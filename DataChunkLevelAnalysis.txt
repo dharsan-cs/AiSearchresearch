@@ -1,0 +1,61 @@
+DATA CHUNK LEVEL ANALYSIS:
+
+For a Query q and Target DataChunk dc:
+
+-> p( DeDup ) = sigmoid( trans( Ci.score - dc.score ) )
+   
+   > Here, Ci is the best-performing chunk in the same semantic/topic space as dc. 
+     Ci is selected independently, without considering dc. 
+   
+   > p(DeDup) represents the probability that dc can outperform the strongest existing 
+     content chunk in its topical space.
+
+   > what different value's of p(DeDup) represents:
+
+      1. p(DeDup) < 45% ,dc got outperformed by competing content
+      2. p(DeDup) ~ 50% ,dc is as-good-as competing content 
+      3. p(DeDup) > 60% ,dc outperformed competing content 
+
+     (Note : competing content here represents best-performing chunk in the same semantic/topic space as dc )
+
+-> p( top_k ) = sigmoid( trans( Ci.score - dc.score ) )
+
+   > Here, Ci is the lowest-performing chunk currently inside the top_k pool. 
+     Ci is selected independently, without considering dc.
+
+   > p(top_k) represents the probability that dc can enter the top_k pool.
+
+   > what different value's of p(top_k) represents:
+
+      1. p(top_k) < 45% ,dc got outperformed by competing content
+      2. p(top_k) ~ 50% ,dc is as-good-as competing content 
+      3. p(top_k) > 60% ,dc outperformed competing content 
+     
+     (Note : competing content here represents lowest-performing chunk currently inside the top_k pool )
+
+-> Determining whether dc will be consumed or not based on it's p(DeDup) and p(top_k):
+
+    > Not Consumed:
+        1.p(DeDup) < 45% or p(top_k) < 45% 
+    
+    > May or May not be Consumed (Uncertain):
+        1. p(DeDup) ~ 50% and p(top_k) ~ 50% ( highly uncertain )
+        2. p(DeDup) ~ 50% and p(top_k) > 60%
+        3. p(DeDup) > 60% and p(top_k) ~ 50% 
+    
+    > Will be consumed:
+        1. p(DeDup) > 60% and p(topk) > 60% 
+            
+    
+
+
+      
+
+ 
+       
+       
+
+
+ 
+
+

@@ -1,0 +1,54 @@
+QUERY-BACKLINK-DEMAND-ANALYSIS
+
+-> Page Authority (PA) analysis for the top pages ranking for a given query
+
+
+   Case 1: Most pages have high Page Authority
+    -> This clearly indicates that content in this query space has high backlink demand.
+    
+    -> The query space may already be saturated with good-quality content.
+
+
+   Case 2: A few pages have high authority while most have low authority
+    -> Backlink demand may or may not exist in this query space.
+    
+    -> The key is understanding why some pages attracted backlinks while others did not.
+
+    -> Some possible reasons:
+       
+       1. Difference in content quality (usefulness, reliability, articulation quality).
+          
+          Example: Linked pages may contain statistics, graphs, or supporting evidence that improve reliability, 
+          while non-linked pages may lack them. Linked pages may also provide more direct value to the query than 
+          non-linked pages.
+
+       2. If the query is YMYL (Your Money or Your Life), source trust could be a reason.
+
+       3. If some non-linked pages are as good as the linked pages, then content distribution could be the reason.
+         (Or the linked pages may have actively worked on acquiring backlinks.)
+
+
+    Case 3: Most pages have very low Page Authority
+      -> Backlink demand cannot be observed in this query space.
+      
+      -> If nobody has created good-quality content for the query, we can experiment by creating 
+         high-quality content, though it may be risky.
+
+      -> If good content already exists and directly addresses the query, but backlinks are still absent, 
+         it may indicate that domain experts do not care enough about content in this query space to link 
+         to it.
+
+   
+    { Assumption: Pages that acquired links through spam, non-legitimate methods, or SEO manipulation are not considered during the evaluation.}
+
+-> Source and anchor text analysis
+  
+   This analysis focuses on:
+
+   -> Who linked to content within the query space.
+
+   -> What type of content they were creating when they needed to reference content from this query space.
+
+   -> What anchor text they used when linking to the content.
+
+   This analysis helps reveal when and why domain experts link to content within a particular query space.

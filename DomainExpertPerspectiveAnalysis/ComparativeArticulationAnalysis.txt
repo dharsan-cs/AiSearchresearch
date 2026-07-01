@@ -1,0 +1,43 @@
+COMPARATIVE-ARTICULATION-ANALYSIS
+
+page_a = pa, page_b = pb, query = q
+
+-> Articulation quality of a page is determined by evaluating whether:
+   1. The main idea is immediately understandable.
+   2. Sentences are grammatically simple and easy to follow.
+   3. Ideas are connected logically with explicit transitions.
+   4. Minimal inference or rereading is required.
+   5. Domain terminology is used clearly and consistently.
+
+-> Articulation analysis between pa and pb is strictly comparative.
+   The objective is to determine which page has better articulation quality relative to the other.
+
+   The deciding factor is the articulation quality of the page as a whole.
+   The articulation quality of individual content pieces is not considered independently.
+
+   Note: Articulation quality must be evaluated only using the criteria defined above.
+
+-> Articulation score range: 0–20 for each page
+
+   > Case 1: Low Difference
+     Both pages have nearly equal articulation quality.
+     pa score ≈ 10 and pb score ≈ 10
+
+   > Case 2: Medium Difference
+     One page has noticeably better articulation quality than the other.
+     Leading page score ≈ 11–15
+     Other page score ≈ 5–9
+
+   > Case 3: High Difference
+     One page has significantly better articulation quality than the other.
+     Leading page score ≈ 16–20
+     Other page score ≈ 1–4
+
+-> Output Format:
+
+articulation: {
+   difference: "low" | "medium" | "high",
+   reason: "<2–3 line intrinsic content-based explanation for the scoring>",
+   page_a_score: <1–20>,
+   page_b_score: <1–20>
+}

@@ -1,0 +1,28 @@
+-> Quality Score
+
+1. Semantic relevance – how closely the content matches the search query
+
+2. Source authority – whether the source can be trusted for this topic
+
+3. Freshness – how recent the content is
+
+4. Content quality – whether the content is useful and informative, not just filler
+     Example:
+     ❌ “AI is important in many fields…”
+     ✅ “In 2025, OpenAI released GPT-5 with X capability…”
+
+5. Diversity – whether the content adds new information instead of repeating what is already covered
+
+Final Score = w1 * semantic_relevance 
+            + w2 * source_authority 
+            + w3 * freshness 
+            + w4 * content_quality 
+            + w5 * diversity
+
+-> The values of w1, w2, w3, w4, w5 change depending on the topic.
+For news or trends, freshness (w3) is more important
+For reviews or decision-making, source authority (w2) is more important
+
+
+-> Information Density in the AI Era (2026)
+The rise of AI assistants like Perplexity and Claude has obliterated the “fluff” model. AI lacks emotions and is immune to verbal persuasion. When a bot scrapes your site, a sentence like “We are a dynamically growing market leader providing innovative logistics solutions” has zero information density (it is useless for vector databases). Conversely, a sentence like “We guarantee 99.9% SLA, a 48-hour implementation time, and full GraphQL API integration with an MOQ of 500 units” has extremely high information density. It is the latter sentence that the LLM will extract and place into a comparison table for a CEO choosing a vendor.

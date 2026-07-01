@@ -1,0 +1,38 @@
+Domain Authority (DA)->Entire Domain :
+
+What? 
+-> DA is Score assigned to Domain( website ) ,which determines domains ability to get ranked in 
+  search engine result pages (serp) .Domain with high DA will have higher chance to get ranked Search 
+  engine results  
+
+-> DA is relative : Determines how well your domain gets ranked in search engines compared to 
+   your competitors ( or other domains in the same niche )  
+
+How is it measured? 
+-> Backlinks (inbound links): both quality and quantity
+-> Linking domain diversity: number of unique websites linking to you
+Overall link profile strength
+
+
+Page Authority (PA)-> Particular Page:
+
+What?
+-> Page Authority is a score that predicts how well a specific webpage is likely to rank on search engine 
+   results pages (SERPs). Pages within the same website can have different PA scores depending on their strength.
+
+How is it measured?
+-> PA is calculated using multiple factors, primarily the quality and quantity of backlinks pointing to that page. 
+   
+
+Topic Authority (TA)-> Particular Topic :
+
+What?
+-> Topic Authority refers to how strongly a domain is perceived as an expert and trustworthy source for a specific topic. 
+   A domain with high topic authority is more likely to be treated as a reliable, go-to source by search engines for that 
+   subject area.
+
+How is it measured?
+-> Relevance of content on that topic
+-> Backlinks from related, trustworthy sites
+-> How well topic pages are connected (internal linking)
+-> Domains that repeatedly publish high-quality content on the same topic build stronger trust

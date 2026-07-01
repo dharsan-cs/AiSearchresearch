@@ -1,0 +1,31 @@
+Server-Side Rendered (SSR)
+
+ . Browser → Request page
+ . Server → Generates HTML with actual content
+ . Browser → Receives full/mostly-full HTML
+ . Browser → Renders page immediately
+
+ After rendering:
+  JS may still load later for interactivity
+  But core content is already present
+
+ heavy lifting is done at the server-side itself  
+
+
+Client-Side Rendering (CSR)( or JS-heavy )
+
+ . Browser → Request page
+ . Server → Returns minimal HTML shell
+ . Browser → Downloads JS bundle
+ . Browser → Executes JS
+ . JS → Makes API calls / builds UI
+ . Browser → Finally renders content
+
+ HTML response initially contains little/no real content
+ Actual content appears only after JavaScript execution in Client-Side.
+
+ heavy lifting is done by the client machine  
+
+
+From SEO ,AEO ,GEO optimization perspective SSR is mostly preferred  
+    

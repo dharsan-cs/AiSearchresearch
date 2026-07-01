@@ -1,0 +1,22 @@
+HNSW (Hierarchical Navigable Small Worlds)
+
+-> HNSW is a graph-based approximate nearest neighbor algorithm that provides high recall and low latency for 
+   high-dimensional vector retrieval.
+
+Parameters:
+
+  1.M : Average number of connections per node. A higher M increases connectivity and usually improves recall, 
+   but also increases memory usage and search time.
+   
+   Typical: 16–48
+
+  2.efConstruction : Determines index quality. It is the size of the candidate pool used to select the best M 
+    neighbors when inserting a new node. A higher efConstruction improves graph quality and recall, but increases 
+    build time. It does not directly affect sear ch latency.
+    
+    Typical: 100–400
+
+  3.efSearch : Determines how much of the graph is explored during search. A higher efSearch improves recall 
+    but increases search latency.
+    
+    Typical : 50

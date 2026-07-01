@@ -1,0 +1,16 @@
+Information Density
+
+Information Density is a metric that measures the concentration of hard, verifiable data (e.g., technical parameters, pricing, certifications, statistics) relative to the total volume (word count) of a piece of content. In an AISO (AI Search Optimization) strategy, this metric completely replaces outdated “Keyword Density.” Because Large Language Models (LLMs) operate on a Retrieval-Augmented Generation (RAG) architecture, they actively ignore marketing fluff, generic claims, and emotional adjectives, favoring content with the highest density of factual data. High Information Density is the fundamental requirement for a brand to be included in the AI-generated “Shortlists” used by B2B decision-makers.
+
+The Origin: The Death of “Word Count” and “Fluff”
+
+During the traditional SEO era, agencies and content departments optimized texts for Google algorithms that (historically) rewarded long-form content. This led to the pathology of “SEO fluff”—producing 10,000-character articles where the actual value could be summarized in a single paragraph. Brands paid for raw volume and keyword repetition. While this made sense for older search engines, it holds zero value for today’s B2B directors trying to cut through the noise.
+
+Information Density in the AI Era (2026)
+
+The rise of AI assistants like Perplexity and Claude has obliterated the “fluff” model. AI lacks emotions and is immune to verbal persuasion. When a bot scrapes your site, a sentence like “We are a dynamically growing market leader providing innovative logistics solutions” has zero information density (it is useless for vector databases). Conversely, a sentence like “We guarantee 99.9% SLA, a 48-hour implementation time, and full GraphQL API integration with an MOQ of 500 units” has extremely high information density. It is the latter sentence that the LLM will extract and place into a comparison table for a CEO choosing a vendor.
+
+The Evolution: First-Party Data Injection
+
+Mature organizations implementing AISO with Delante stop paying for “characters with spaces” and start investing in structured data. We deploy an architecture based on First-Party Data Injection. This means condensing expert knowledge into hard, semantic formats: specification tables, transparent pricing, technical FAQs, and reports grounded in hard CRM data.
+

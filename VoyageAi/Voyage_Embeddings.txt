@@ -1,0 +1,24 @@
+VOYAGE AI'S - VOYAGE 4 EMBEDDING MODEL   
+
+-> Voyage 4 model family( source - voyage Ai site )
+   
+   These models serve two key use cases: existing customers seeking more 
+   accurate retrieval, and developers building context-engineered agents that require high retrieval 
+   accuracy with low latency and cost for high-volume reads (e.g., from shared memory)
+   
+-> Model specifications
+   -> code : "voyage-4"
+   -> Vector Dimension - 1024
+   -> context-window - 32000 tokens 
+   -> Avg latency - 50-70 ms  
+   -> Max Batch size - 1000 Nos  
+   -> Max overall tokens per request - 320,000 tokens
+     ( all input texts combined )
+   -> price - 0.06$ per million tokens  
+
+
+ -> Rate limits Tier 1 (Payment method added)
+     -> 8m TPM (tokens per minute)
+     -> 2000 RPM (requests per minute)
+       
+ 

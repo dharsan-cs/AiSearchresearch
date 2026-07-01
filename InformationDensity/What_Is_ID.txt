@@ -1,0 +1,26 @@
+INFORMATIVE STATEMENTS :-
+
+A statement is considered informative if it meaningfully conveys useful information and reduces uncertainty by delivering clear, specific, and reliable insights. An informative statement should:
+
+* Provide actionable guidance
+* Include analysis or impact
+* Demonstrate reasoning or causality
+* Be backed by high-confidence signals, avoiding vague or low-confidence language
+* Maintain clarity and precision, avoiding fluff, ambiguity, or unnecessary wording.
+
+
+###FLUFF STATEMENTS :-
+
+A fluff statement is one that adds little to no value in conveying useful information. It typically:
+
+* Provides no actionable insight or concrete information
+* Uses vague or generic language
+* Lacks specifics, reasoning, or evidence
+* Exists mainly to fill space or increase content length
+* Often includes buzzwords. 
+
+
+### INFORMATIVE DENSITY :-
+
+A text chunk has high information density when it contains a high proportion of informative statements and minimal fluff—i.e., useful information is tightly packed with little wasted space.
+The information density score of text has nothing to do with its relavence to the user query.

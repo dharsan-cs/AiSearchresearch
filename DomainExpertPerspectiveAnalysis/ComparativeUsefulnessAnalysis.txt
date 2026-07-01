@@ -1,0 +1,47 @@
+COMPARATIVE-USEFULNESS-ANALYSIS 
+
+pa = page_a, pb = page_b, q = query
+
+-> Content in pa or pb is considered useful only if it directly answers q by providing 
+   actionable information or helping with decision-making.
+
+-> Page Usefulness analysis between pa and pb is purely comparative. 
+   The goal is to determine which page contains more useful content relative to the other page.
+
+    > If page_x has a higher usefulness score than page_y, it means page_x contains 
+      more useful content than page_y.
+
+    > If both pages have similar scores, it means both contain nearly the same amount 
+      of useful content.
+
+    > Page usefulness scoring depends only on the amount of useful content present 
+      in each page. Other factors such as reliability, quality, authority, or trust 
+      must not influence the score.
+
+   Note: A piece of content should be counted as useful only if it satisfies the 
+   usefulness definition above.
+
+-> Usefulness score range: 0–20 for each page
+
+    > Case 1: Low Difference
+      Both pages contain a similar amount of useful content.
+      pa score ≈ 10 and pb score ≈ 10
+
+    > Case 2: Medium Difference
+      One page contains a noticeably higher amount of useful content.
+      Leading page score ≈ 11–15
+      Other page score ≈ 5–9
+
+    > Case 3: High Difference
+      One page contains significantly more useful content than the other.
+      Leading page score ≈ 16–20
+      Other page score ≈ 1–4
+
+-> Output Format:
+
+usefulness: {
+   difference: "low" | "medium" | "high",
+   reason: "<2–3 line intrinsic content-based explanation for the scoring>",
+   page_a_score: <1–20>,
+   page_b_score: <1–20>
+}

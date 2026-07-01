@@ -1,0 +1,39 @@
+## Query Fanout
+
+Query fanout is the process of taking a user's main query and generating multiple related 
+sub-queries that the user could have asked to fully cover the topic.In some cases, it also 
+involves decomposing a single natural-language query into smaller, more focused sub-queries. 
+This helps retrieve more complete and relevant information.
+
+Example
+
+Main query - Best cleanser for teenage girls with oily skin
+
+Query fanout:
+-> Best cleanser for teenagers
+-> Cleanser for oily skin
+-> Ingredients to avoid for teenage skin
+-> Gentle face wash reviews
+
+
+## Typical Top-k Selection Process During Query Fanout
+
+Selecting the Top-K Chunks from Multiple Subqueries
+
+-> Each subquery retrieves a set of data chunks, which are ranked independently. The ranking can 
+   be based on factors such as relevance, information density, recency, or any other retrieval score.
+
+-> The ranked lists from all subqueries are then combined using Reciprocal Rank Fusion (RRF). RRF 
+   assigns higher scores to chunks that rank well across multiple subqueries, rather than chunks 
+   that rank highly for only a single subquery.
+
+-> Based on the RRF scores, the top N chunks are selected.
+
+-> A cross-encoder then scores these top N chunks against the original user query. Finally, the top K 
+   chunks with the highest cross-encoder scores are selected and passed to the LLM.
+
+
+## Ai-Seo
+
+-> From an AI SEO perspective, pages that directly and thoroughly answer multiple related queries are 
+   more likely to be used than pages optimized for a single query. 

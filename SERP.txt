@@ -1,0 +1,27 @@
+SEARCH-ENGINE-RANKING
+
+-> Search engine rankings for a page, for a given query, are typically based on
+
+   -> Content quality
+      (relevance, query-intent match, and information depth/density)
+
+   -> Information gain
+      (whether the content adds something new compared to existing relevant content)
+
+   -> Backlinks
+      (the number, quality, and relevance of inbound links from other sites)
+
+   -> Topical authority
+      (overall authority and expertise of the website in that topic area)
+
+   -> User engagement signals
+      (how users interact with the page and search results)
+
+   Note :- Backlinks ,Topical authority and Content quality most important metrics  
+
+-> For a given query, even a high-quality blog post with strong backlinks and topical authority can be outranked by a 
+   relevant Reddit thread where many real users actively discuss the topic. 
+
+-> In general, for opinion-based queries, search engines often value authentic public discussions and forums more than 
+   traditional articles or blogs. A significant portion of modern search queries, especially those influencing purchasing 
+   or adoption decisions, are implicitly opinion-based. 

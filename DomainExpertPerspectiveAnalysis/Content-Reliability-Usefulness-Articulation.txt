@@ -1,0 +1,65 @@
+Measuring Usefulness, Reliability ,Articulation Quality Content for Query q
+
+
+-> Queries can broadly be classified into three categories:
+    
+    1. Action-seeking queries (“how” type queries)
+    2. Decision-guidance queries (“why”, “best tool for …” type queries)
+    3. Ground-truth queries (“what is the pricing for tool X” type queries)
+   
+   Most content (blogs/articles) is built around the first two categories, while 
+   the third category can often be handled directly by search engines without requiring 
+   human expertise.
+
+	
+-> Useful content directly addresses query q by providing,    
+
+    1. actionable information
+    2. proper guidance for decision-making.
+
+
+-> Reliable content provides proper or acceptable reasoning/justification for the claims, actions, or guidance it gives.
+
+   > Highly reliable if its claims are supported by reasoning or justification based on:
+      
+      1. Ground truth
+      2. Research or experimentation
+      3. Reasonable statements (e.g., general user behavior)
+   
+   > Medium reliability if the reasoning or justification itself requires further verification or support 
+     (e.g., “this is the only tool that can do this”). So given content cannot be determined reliable or not.
+     
+   > Low reliability if the reasoning or justification contradicts ground truth or logic.
+
+
+-> Articulation quality of content is determined by how easily a person familiar with the domain can understand 
+   the content when reading it.
+     
+   > High Articulation Quality:
+       
+        > Content is understandable in a single read because
+             1. Main idea is immediately clear.
+             2. Sentences are grammatically simple and easy to parse.
+             3. Ideas flow logically with explicit connections.
+             4. Minimal inference or rereading required.
+             5. Domain terminology is used clearly and consistently.
+                 
+   
+   > Medium Articulation Quality:
+       
+        > Content becomes understandable after rereading or additional reasoning because
+             1. Main idea is somewhat clear but not immediately obvious.
+             2. Some sentences are complex, dense, or indirectly phrased.
+             3. Logical connections are partially implicit.
+             4. Reader must infer some relationships or intent.
+             5. Terminology is mostly correct but not always clearly framed.
+        
+
+   > Low Articulation Quality: 
+
+        > Content is difficult to understand or highly prone to misunderstanding because
+             1. Main idea is unclear or poorly expressed.
+             2. Sentences are grammatically confusing, fragmented, or overly tangled.
+             3. Logical flow is weak or missing.
+             4. Heavy inference is required to reconstruct meaning.
+             5. Terminology is misused, inconsistent, or unexplained.

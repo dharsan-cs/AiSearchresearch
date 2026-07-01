@@ -1,0 +1,28 @@
+Disjoint Set Union (DSU) / Union-Find
+
+The Disjoint Set Union (DSU) algorithm is used to efficiently group elements into disjoint (non-overlapping) sets based on 
+a given set of edges. For each edge `{a, b}`, the algorithm merges the clusters containing `a` and `b`. At the end, it produces 
+distinct groups representing connected components.
+
+Core Components:
+
+* Parent Array
+  Maintains the representative (root) of each element.
+  `parent[i]` points to the parent of node `i`, and the root is the node that points to itself.
+
+* Rank Array
+  Used to optimize union operations by attaching the smaller tree under the larger one, ensuring the overall tree height remains minimal.
+
+Key Operations:
+
+* Find(x)
+  Returns the root of element `x`.
+  Uses path compression, where nodes along the path are directly connected to the root, leading to near constant-time complexity.
+
+* Union(x, y)
+  Merges the sets containing `x` and `y`.
+  Uses the rank heuristic to attach the smaller tree under the larger tree’s root for efficiency.
+
+* Grouping
+  After processing all edges, a grouping function iterates over elements, applies `find()` to determine their roots, and constructs a dictionary/map of root → list of elements, representing final disjoint groups.
+

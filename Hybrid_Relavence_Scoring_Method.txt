@@ -1,0 +1,9 @@
+HYBRID RELAVENCE SCORING 
+
+-> 0.4 weight is given to the keyword matching score (BM25 score)
+
+-> 0.6 weight is given to the semantic similarity score
+
+-> Relevance(q, data) = 0.4 × keyword(q, data) + 0.6 × semantic(q, data)
+
+-> Final relevance score = max(Relevance(q, data)) over all queries linked to that data chunk

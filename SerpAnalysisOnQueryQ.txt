@@ -1,0 +1,34 @@
+SERP ANALYSIS FOR Query q :
+
+-> Check whether existing content directly answers q 
+   > If not build good content which directly address's q
+
+-> Check whether the existing relevant content is informative 
+   > If not, create content that is both relevant and information-rich
+
+-> Analyze the authority of sites ranking in SERP :
+   
+   > Case 1: 90% - 100% recommended sites have DA > 50 
+
+      . q may be a YMYL (Your Money or Your Life) query ,so source authority (topical authority) is highly important for q
+        ( Low DA sites should generally avoid targeting this query ).
+     
+      . or q is likely saturated with answers ( Create content only if a strong content gap exists (rare case) ). 
+
+   > Case 2 : Mix of low and high DA sites
+ 
+      . Page-level performance matters more than source-level authority ,content quality and backlink quality play the key role.
+        ( Build high-quality content + high-quality backlinks )
+
+   > Case 3 : Majority of ranking sites have very low authority
+
+      . Authority (both Page level + source level ) matters less ,q may be a very low-volume query 
+       ( Building good content should usually be enough ).
+
+-> Check for content gaps in existing results
+     > A topic ti could explain the query in a more informative way (quality gap).
+     > A topic tj could answer the query more directly (relevance gap).
+     > A topic tk could answer the query in a more direct and informative way (quality + relevance gap).
+
+-> Check whether new unexplored topics exist
+     > Find ( or Predict ) unexplored topics that can directly answer q.

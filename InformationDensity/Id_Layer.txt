@@ -1,0 +1,20 @@
+MEASURING INFORMATION QUALITY (DENSITY ,FLUFF ,REPETITION):
+
+-> To evaluate information quality in text chunks, we use Gemini 2.5 Flash. This model is preferred over Gemini 3.1
+   Flash-Lite (Preview), which offers similar performance at lower cost and latency, because the model is still in 
+   the preview stage.
+
+-> Each text chunk is analyzed and assigned the following scores: 
+    {
+      "information_density": 0-10,
+      "fluff_score": 0-10,
+      "redundancy_score":0-10
+    }  
+
+-> Model_Specification (Tier-1 User): 
+   -> contex_window : 1 Million tokens 
+   -> Max Requests Per Minute : 1000 rpm
+   -> Max Input Tokens Per Minute : 1 Million tokens
+   -> Max Request Per Day : 10,000 rpd 
+   -> Per Million input tokens ( standard ) : $0.30-standard 
+   -> Per Million output tokens ( standard ) : $2.50-standard 

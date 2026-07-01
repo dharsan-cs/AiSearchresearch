@@ -1,0 +1,22 @@
+-> so basic BM25 (Okapi variant) algorithm will used assign query ,data chunk keyword match score  
+
+-> Tokenization pipeline: a custom tokenizer is used that performs:
+   1.lowercasing
+   2.punctuation removal
+   3.whitespace-based splitting (text.split(" "))
+   4.stopword removal
+
+-> All data chunks are tokenized once upfront to avoid repeated preprocessing.
+
+
+-> For each query:
+    1. bm25 indexing is done for each query's data chunks independently to prevent cross-query interference
+    
+    2. BM25 scores are computed between the query and each chunk
+    
+    3.results are stored in chunks metadata in the form:
+       query_id → keyword_score
+     (a single chunk can be associated with multiple queries)
+
+
+

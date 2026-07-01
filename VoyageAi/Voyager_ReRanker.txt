@@ -1,0 +1,25 @@
+VOYAGE AI'S - reranker-2.5-lite Re-Ranking Model
+
+-> Re-ranking is a method where the query and a document are given together as a single input to a cross-encoder model. 
+   The model looks at both at the same time and outputs a relevance score. This usually gives more accurate results compared 
+   to encoding the query and document separately and then using cosine similarity.
+
+-> After embedding-based similarity search, the top N chunks are selected and then re-ranked using cross-encoder models.
+
+-> Voyage Ai's : reranker-2.5-lite (model optimized for latency and quality )
+     
+    -> Max query token + doc token : 32000 tokens  
+    -> Max docs per request : 1000 nos  
+    -> Max tokens per request ( all input texts combined ) : 600,000
+       ( the number of query tokens × the number of documents + sum of the number of tokens in all documents )
+    -> Average latency : 670ms
+    -> cost : $0.02 per million token
+
+-> Rate limits Tier 1 (Payment method added)
+   -> 4m TPM (tokens per minute)
+   -> 2000 RPM (requests per minute)
+
+
+  
+       
+       

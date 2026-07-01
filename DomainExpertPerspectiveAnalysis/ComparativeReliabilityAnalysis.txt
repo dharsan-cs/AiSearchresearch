@@ -1,0 +1,53 @@
+COMPARATIVE-RELIABILITY-ANALYSIS
+
+page_a = pa , page_b = pb , query = q
+
+-> Content in pa or pb is considered reliable only if the claims, actions, or guidance it contains are supported by 
+   at least one of the following:
+
+      1. Ground-truth facts
+      2. Research
+      3. Experimentation
+      4. Widely observed general patterns or behaviors
+
+   Content is not considered reliable if its reasoning or justification itself requires additional verification, or 
+   if it contradicts ground truth or logical reasoning.
+
+-> Reliability analysis between pa and pb is purely comparative.
+   The objective is to determine which page contains a higher proportion (or percentage) of reliable content relative 
+   to the other page.
+
+   The primary factor is the proportion of reliable content within each page, not the total amount of reliable content.
+
+    > If page_x receives a higher reliability score than page_y, it means page_x contains a higher proportion of reliable 
+      content compared to page_y.(It is still possible for page_y to contain a larger total amount of reliable content.)
+
+    > If both pages receive similar scores, it means both contain nearly the same proportion of reliable content.
+
+   Note:
+   A piece of content should be counted as reliable only if it satisfies the reliability definition above.
+
+-> Reliability score range: 0–20 for each page
+
+    > Case 1: Low Difference
+      Both pages contain a similar proportion of reliable content.
+      pa score ≈ 10 and pb score ≈ 10
+
+    > Case 2: Medium Difference
+      One page contains a noticeably higher proportion of reliable content.
+      Leading page score ≈ 11–15
+      Other page score ≈ 5–9
+
+    > Case 3: High Difference
+      One page contains a significantly higher proportion of reliable content.
+      Leading page score ≈ 16–20
+      Other page score ≈ 1–4
+
+-> Output Format:
+
+reliability: {
+   difference: "low" | "medium" | "high",
+   reason: "<2–3 line intrinsic content-based explanation for the scoring>",
+   page_a_score: <1–20>,
+   page_b_score: <1–20>
+}
