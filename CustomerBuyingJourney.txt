@@ -1,0 +1,64 @@
+Customer Buying Journey
+
+Products Under Consideration : B2B SaaS (erp ,crm ,hrms ,helpdesk.etc) ,Marketing software 
+(leads generator ,Ads management ,marketing os .etc) Developer Tools. 
+
+A typical customer's buying journey is mostly spent on research. By the time they request a demo or
+make an enquiry, they usually have a clear understanding of their problem, the solutions available, 
+what they want, why they want it, and are already familiar with the relevant terminology.
+
+Note: We are discussing high-value, high-risk products where making the wrong purchase decision can 
+lead to significant time and financial loss.
+
+1. Problem Awareness
+   At this stage, the buyer realizes that a problem exists. They are not actively searching for 
+   the problem yet. Instead, awareness is triggered through one or more of the following:
+  
+   -> LinkedIn content (posts shared, liked, or commented on by people in their network)
+   -> Paid advertisements
+   -> Internal reporting or business metrics that reveal the problem
+   -> Personal observation or day-to-day work experiences that expose the issue
+
+
+2. Broad Research (Problem, Solution, and Product)
+   At this stage, buyers do in-depth research to understand their problem, explore possible solutions, 
+   and discover relevant products. Most product discovery happens during this phase.
+
+   Key research channels include:
+
+  -> Reddit conversations
+  -> LLMs (ChatGPT, Gemini, Claude, Perplexity)
+  -> SEO blogs
+  -> User-generated blogs and reviews
+  -> YouTube
+  -> Community-specific forums
+  -> G2 and Capterra
+
+
+3. Product-specific analysis
+  At this stage, the buyer evaluates a single product in depth by reviewing information from multiple 
+  trusted sources. Most of the products analyzed here were typically discovered during the broader solution 
+  research phase.
+
+  Sources commonly used include:
+
+  -> LinkedIn
+  -> Customer testimonials
+  -> Reddit discussions about the product
+  -> G2 and Capterra reviews
+  -> The product's landing page + Other Aspects of product pricing ,features .etc
+
+
+4. Enquiry/Purchase
+   The buyer requests a demo or contacts the vendor. If the product meets their requirements, they proceed 
+   with the purchase.
+
+
+
+
+
+
+
+
+
+
