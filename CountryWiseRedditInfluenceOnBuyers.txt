@@ -1,0 +1,34 @@
+COUNTRY WISE REDDIT INFLUENCE ON BUYER'S
+
+Products Under Consideration : B2B SaaS (erp ,crm ,hrms ,helpdesk.etc) ,Marketing software 
+(leads generator ,Ads management ,marketing os .etc) and Developer Tools.
+
+country wise analysis on to what extend reddit influence potential buyers product research 
+phase.
+
+Tier 1:
+ -> These are countries where Reddit is a mainstream research source among developers, founders, 
+ IT managers, marketers and SMB buyers
+
+ | Country        | Reddit Influence | Why                                                                                                                 |
+ | -------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------- |
+ | United States  | 10/10            | Reddit is deeply embedded into software research culture. Buyers actively search "Reddit" alongside software names. |
+ | Canada         | 9/10             | Similar buying behavior as US. Large Reddit penetration among tech professionals.                                   |
+ | United Kingdom | 8.5/10           | Reddit widely used for software recommendations, especially among SMBs and developers.                              |
+ | Australia      | 8.5/10           | Very Reddit-heavy tech ecosystem. High trust in community discussions.                                              |
+ | Ireland        | 8/10             | Strong SaaS/startup ecosystem. Reddit frequently used by developers and founders.                                   |
+ | New Zealand    | 8/10             | Similar to Australia although smaller market.                                                                       |
+
+Tier 2:
+ -> These countries absolutely have Reddit users ,while Reddit is one research input rather than the dominant one.
+ 
+ | Country     | Influence |
+ | ----------- | --------- |
+ | Germany     | 6.5/10    |
+ | Netherlands | 7/10      |
+ | Sweden      | 7/10      |
+ | Denmark     | 6.5/10    |
+ | Norway      | 6.5/10    |
+ | Finland     | 6.5/10    |
+ | Belgium     | 6/10      |
+ | Switzerland | 6/10      |
