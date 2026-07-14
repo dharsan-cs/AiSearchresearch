@@ -1,0 +1,63 @@
+####### Reddit As Product Visibility Channel
+
+-> Reddit plays a key role in independent product research because people believe they 
+   can get unbiased opinions on problems, solutions, and products from real users and 
+   experts.
+
+
+-> Making genuine contributions, sharing useful expertise in discussions related to your 
+   product, and naturally mentioning your product can be one of the best ways to get potential 
+   customers interested.
+
+   However, it is also a high-risk strategy. The most trusted discussions usually happen in 
+   subreddits with strict no-promotion rules. Even if your comment is genuinely helpful, 
+   moderators may still remove it.
+
+   From moderator perspective, allowing one company to mention its product means they would have 
+   to allow every company to do the same, which would eventually reduce the quality of 
+   discussions.
+   
+   As a result, you can never be sure what will happen. Your comment might stay or be removed. 
+   Your account might continue contributing or be banned. The outcome is unpredictable.
+   
+   This is main reason why reddit is most un-reliable channel for building product visibility  
+
+
+
+-> Two different approaches company/product team can follow for reddit engagement
+   
+   Type-1 : Contribute genuinely to discussions without promoting your product. Avoid 
+            mentioning your company or product unless it is directly relevant to the 
+            conversation and allowed by the subreddit's rules or moderators.
+
+            This approach helps your company share valuable knowledge during users' 
+            product research. However, most people may not realize that the advice is 
+            coming from your company. Using an official Reddit account with your 
+            company name and logo may improve recognition, but its impact on product 
+            discovery is still unclear.
+            
+            Overall, this approach does not provide a strong or clear advantage for 
+            product discovery. In some cases, it may have little to no impact on helping 
+            users discover your product.
+
+
+   Type-2 : Mention your product only when it's genuinely relevant and adds value to the 
+            discussion ("even if moderator say No for self promotion").
+
+            Follow the 90/10 rule: 90% helpful advice, 10% product mention. If you're making 
+            9 useful comments, make 1 comment with a name drop in it. Occasionally recommend 
+            other niche products too. This lowers your ban risk, but doesn't eliminate it.
+
+            There's no guarantee your comment will stay up, and you cannot be sure your account 
+            stay's live or banned tomorrow, but this approach offers the highest product 
+            discovery potential.
+
+
+-> I don't think Reddit community participation is a reliable long-term strategy for building product 
+   visibility and trust. It offers high upside but also high risk.
+
+   Instead, create genuinely educational SEO content around your customers' questions. Optimize it for
+   both Google and AI search.
+
+   Publish consistently and use strong internal linking to build topical authority. It's a more reliable 
+   way to earn visibility and trust during the customer research phase.
