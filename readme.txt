@@ -1,4 +1,4 @@
-Topics Covered ( Date : 29 June 2026 )
+Topics Covered ( Date : 15 july 2026 )
 
 Base : How Ai search Works 
 ( Scraping ,chunking ,relevance(bm25+embedding) ,information density ,Authority ,Recency ,DeDup(HNSW + DisjointSetUnion) )
@@ -15,3 +15,7 @@ Base : How Ai search Works
 5.QueryFanout-TopKSelection
 
 6.ContentStructureOptimization
+
+7.CustomerPurchaseJourneyAnalyses
+
+8.RedditAsProductVisibilityChannel
